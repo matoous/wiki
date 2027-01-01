@@ -1,4 +1,4 @@
-import { defineConfig } from "cf/config";
+import { bindings, defineConfig } from "cf/config";
 
 export default defineConfig({
   accountId: "63b8e64f90bbe4f59a59706725d32033",
@@ -10,7 +10,10 @@ export default defineConfig({
     observability: {
       enabled: true,
     },
+    entrypoint: "./src/worker.ts",
+    env: { ASSETS: bindings.assets() },
     assets: {
+      runWorkerFirst: ["/", "/*/"],
       htmlHandling: "auto-trailing-slash",
       notFoundHandling: "404-page",
     },

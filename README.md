@@ -36,13 +36,28 @@ npm ci --ignore-scripts
 npm run build
 ```
 
+### Reading the wiki as Markdown
+
+Every article has an `index.md` file. [Browse the Markdown index](/llms.txt) or request Markdown at an article's usual URL.
+
+```fish
+curl -H 'Accept: text/markdown' https://wiki.dzx.cz/computer_science/programming/
+```
+
+Use `npm run preview` after building to test content negotiation locally. The Astro dev server serves the direct Markdown URLs.
+
 ## Deploying to Cloudflare
 
-The [Cloudflare CLI](https://developers.cloudflare.com/cf/) deploys `dist/` as static assets for the `wiki` Worker on `workers.dev` and `wiki.dzx.cz`. Worker settings live in `cloudflare.config.ts`.
+The [Cloudflare CLI](https://developers.cloudflare.com/cf/) deploys the `wiki` Worker on `workers.dev` and `wiki.dzx.cz`. Worker settings live in `cloudflare.config.ts`.
 
-Cloudflare Workers Builds runs `npm run build` on each push. On `main`, it deploys the site with `npx cf deploy dist`. On other branches, `npx cf workers versions create dist` uploads a version without changing production traffic.
+Cloudflare Workers Builds needs these commands to include the Worker that serves Markdown.
 
-GitHub Actions checks the build and runs a deployment dry run.
+| Branch | Build command | Deploy command |
+| --- | --- | --- |
+| `main` | `npm run build` | `npx cf deploy --prebuilt` |
+| Other branches | `npm run build` | `npx cf workers versions create --prebuilt` |
+
+GitHub Actions checks the build, tests the responses, and runs a deployment dry run.
 
 You can rebuild the site and check the deployment without signing in or uploading files.
 

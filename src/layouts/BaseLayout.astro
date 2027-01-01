@@ -22,6 +22,8 @@ const { page } = Astro.props;
     <title>{page.title} | Mat's Wiki</title>
     <meta name="description" content={page.excerpt || "Mat's wiki and notes."} />
     <link rel="canonical" href={new URL(page.route, Astro.site)} />
+    <link rel="alternate" type="text/markdown" href={`${page.route}index.md`} />
+    <link rel="describedby" type="text/plain" href="/llms.txt" />
     <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
     <script is:inline>
       document.documentElement.dataset.theme = localStorage.getItem("theme-preference") || "light";

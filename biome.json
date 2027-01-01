@@ -4,11 +4,13 @@
     "includes": [
       "astro.config.ts",
       "cloudflare.config.ts",
+      "vite.config.ts",
       "biome.json",
       "package.json",
       "package-lock.json",
       "tsconfig.json",
       "src/**/*.ts",
+      "tests/**/*.mjs",
       "static/**/*.js"
     ]
   },

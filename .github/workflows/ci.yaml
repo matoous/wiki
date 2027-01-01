@@ -37,8 +37,11 @@ jobs:
       - name: Run Astro check
         run: npm run check
 
-      - name: Build static site
+      - name: Build site and Worker
         run: npm run build
 
+      - name: Check Markdown responses
+        run: npm test
+
       - name: Check Cloudflare deployment
-        run: npx cf deploy dist --dry-run
+        run: npx cf deploy --prebuilt --dry-run

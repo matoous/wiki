@@ -19,6 +19,14 @@ export type WikiNode = BreadcrumbItem & {
   children: WikiNode[];
 };
 
+export async function getWikiPaths() {
+  const pages = await getAllPages();
+  return pages.map((page) => ({
+    params: { slug: page.route === "/" ? undefined : page.route.slice(1, -1) },
+    props: { page },
+  }));
+}
+
 export async function getAllPages(): Promise<WikiPage[]> {
   const pages = (await getCollection("wiki")).map((entry) => ({
     entry,
