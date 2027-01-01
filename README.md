@@ -40,7 +40,9 @@ npm run build
 
 The [Cloudflare CLI](https://developers.cloudflare.com/cf/) deploys `dist/` as static assets for the `wiki` Worker on `workers.dev` and `wiki.dzx.cz`. Worker settings live in `cloudflare.config.ts`.
 
-Cloudflare Workers Builds runs `npm run build` and `npx cf deploy dist` on pushes to `main`. GitHub Actions checks the build and runs a deployment dry run.
+Cloudflare Workers Builds runs `npm run build` on each push. On `main`, it deploys the site with `npx cf deploy dist`. On other branches, `npx cf workers versions create dist` uploads a version without changing production traffic.
+
+GitHub Actions checks the build and runs a deployment dry run.
 
 You can rebuild the site and check the deployment without signing in or uploading files.
 

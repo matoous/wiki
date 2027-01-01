@@ -5,7 +5,6 @@
 /node_modules
 /.astro
 /.cloudflare
-/.wrangler
 .dev.vars*
 !.dev.vars.example
 .env*
