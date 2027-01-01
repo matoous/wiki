@@ -57,7 +57,7 @@ Cloudflare Workers Builds needs these commands to include the Worker that serves
 | `main` | `npm run build` | `npx cf deploy --prebuilt` |
 | Other branches | `npm run build` | `npx cf workers versions create --prebuilt` |
 
-GitHub Actions checks the build, tests the responses, and runs a deployment dry run.
+GitHub Actions checks the build and runs a deployment dry run.
 
 You can rebuild the site and check the deployment without signing in or uploading files.
 

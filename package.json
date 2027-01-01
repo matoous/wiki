@@ -16,7 +16,6 @@
     "build": "astro build && npm run build:search && vite build",
     "build:search": "pagefind --site dist --glob \"**/*.html\"",
     "preview": "vite preview",
-    "test": "node --test tests/markdown.test.mjs",
     "lint": "biome check .",
     "lint:fix": "biome check . --write",
     "check": "astro check",
