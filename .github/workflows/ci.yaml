@@ -40,5 +40,7 @@ jobs:
       - name: Build site and Worker
         run: npm run build
 
-      - name: Check Cloudflare deployment
-        run: npx cf deploy --prebuilt --dry-run
+      - name: Check Cloudflare deployments
+        run: |
+          npm run deploy:production -- --dry-run
+          npm run deploy:preview -- --dry-run

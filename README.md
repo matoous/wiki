@@ -54,14 +54,14 @@ Use `npm run preview` after building to test content negotiation locally. The As
 
 The [Cloudflare CLI](https://developers.cloudflare.com/cf/) deploys the `wiki` Worker on `workers.dev` and `wiki.dzx.cz`. Worker settings live in `cloudflare.config.ts`.
 
-Cloudflare Workers Builds needs these commands to include the Worker that serves Markdown.
+Cloudflare Workers Builds stores the build and deploy commands separately for each branch trigger. Both deploy scripts use the Vite build output so the Worker that serves Markdown ships with the static files. Passing `dist` to `cf` selects an assets-only deployment and fails when a Worker entrypoint is configured.
 
 | Branch | Build command | Deploy command |
 | --- | --- | --- |
-| `main` | `npm run build` | `npx cf deploy --prebuilt` |
-| Other branches | `npm run build` | `npx cf workers versions create --prebuilt` |
+| `main` | `npm run build` | `npm run deploy:production` |
+| Other branches | `npm run build` | `npm run deploy:preview` |
 
-GitHub Actions checks the build and runs a deployment dry run.
+GitHub Actions runs both deploy scripts with `--dry-run`. Only the production command changes live traffic.
 
 You can rebuild the site and check the deployment without signing in or uploading files.
 

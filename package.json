@@ -19,7 +19,9 @@
     "lint": "biome check .",
     "lint:fix": "biome check . --write",
     "check": "astro check",
-    "deploy": "npm run build && cf deploy --prebuilt"
+    "deploy": "npm run build && npm run deploy:production --",
+    "deploy:production": "cf deploy --prebuilt",
+    "deploy:preview": "cf workers versions create --prebuilt"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.7",
