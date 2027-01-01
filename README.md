@@ -26,6 +26,10 @@ This wiki server several purposes, some personal, some public:
 - Locally I prefer to use [ag](https://github.com/ggreer/the_silver_searcher) and search for keywords when looking for something, [Nikita Voloboev uses Alfred workflow](https://wiki.nikitavoloboev.xyz/#using-the-wiki-well) which seems like a great solution too. It's up to you 🤷
 - I build the structure on the fly as I add more links and text thus the wiki is still quite messy in that sense
 
+### Organizing notes
+
+The sidebar follows the folders. Use `topic.md` for a single page and `topic/index.md` when the topic has subpages. A folder without an index groups its children in the sidebar. Keep each note in one place and link to it from related pages.
+
 ### Building the static site
 
 Use Node.js 24 and npm 10 or 11, as in CI.
@@ -41,7 +45,7 @@ npm run build
 Every article has an `index.md` file. [Browse the Markdown index](/llms.txt) or request Markdown at an article's usual URL.
 
 ```fish
-curl -H 'Accept: text/markdown' https://wiki.dzx.cz/computer_science/programming/
+curl -H 'Accept: text/markdown' https://wiki.dzx.cz/technology/programming/
 ```
 
 Use `npm run preview` after building to test content negotiation locally. The Astro dev server serves the direct Markdown URLs.

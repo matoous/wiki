@@ -52,8 +52,7 @@ export async function getAllPages(): Promise<WikiPage[]> {
       path += `${segment}/`;
       let node = siblings.find((item) => item.path === path);
       if (!node) {
-        // Some folders use a namesake page (reading/reading.md) instead of index.md.
-        const target = byRoute.get(path) ?? byRoute.get(`${path}${segment}/`);
+        const target = byRoute.get(path);
         node = {
           path,
           title: target?.title ?? humanizeId(segment),
@@ -64,9 +63,6 @@ export async function getAllPages(): Promise<WikiPage[]> {
       }
 
       breadcrumbs.push(node);
-      if (node.route === page.route) {
-        break;
-      }
       siblings = node.children;
     }
 
