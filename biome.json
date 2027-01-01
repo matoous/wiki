@@ -3,6 +3,7 @@
   "files": {
     "includes": [
       "astro.config.ts",
+      "cloudflare.config.ts",
       "biome.json",
       "package.json",
       "package-lock.json",

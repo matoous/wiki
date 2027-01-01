@@ -5,7 +5,7 @@
   "version": "0.1.0",
   "description": "Astro-powered static site for Matt's wiki",
   "engines": {
-    "node": ">=22 <25",
+    "node": ">=22.19.0 <25",
     "npm": ">=10 <12"
   },
   "packageManager": "npm@10.9.4",
@@ -19,7 +19,7 @@
     "lint": "biome check .",
     "lint:fix": "biome check . --write",
     "check": "astro check",
-    "deploy": "npm run build && wrangler deploy"
+    "deploy": "npm run build && cf deploy dist"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.7",
@@ -29,9 +29,9 @@
     "@types/node": "^24.6.0",
     "astro": "^6.1.8",
     "astro-icon": "^1.1.5",
+    "cf": "^1.4.0",
     "gray-matter": "^4.0.3",
     "pagefind": "^1.3.0",
-    "typescript": "^5.9.2",
-    "wrangler": "^4.83.0"
+    "typescript": "^5.9.2"
   }
 }

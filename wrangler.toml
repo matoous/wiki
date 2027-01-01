@@ -13,6 +13,6 @@ not_found_handling = "404-page"
 enabled = true
 
 [[routes]]
-pattern = "wiki.dzx.com"
-zone_name = "dzx.com"
+pattern = "wiki.dzx.cz"
+zone_name = "dzx.cz"
 custom_domain = true

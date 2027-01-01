@@ -39,3 +39,6 @@ jobs:
 
       - name: Build static site
         run: npm run build
+
+      - name: Check Cloudflare deployment
+        run: npx cf deploy dist --dry-run

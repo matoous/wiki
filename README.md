@@ -28,36 +28,29 @@ This wiki server several purposes, some personal, some public:
 
 ### Building the static site
 
-This repo now builds directly with Astro. The markdown tree in the repository root is rendered into a static site, and Pagefind indexes the generated docs pages from `dist/` without crawling linked destinations.
+Use Node.js 24 and npm 10 or 11, as in CI.
+Astro renders the Markdown files into `dist/`, then Pagefind indexes the generated pages.
 
-```sh
-cd /Users/matousdzivjak/code/github.com/matoous/wiki
-npm install --ignore-scripts
+```fish
+npm ci --ignore-scripts
 npm run build
 ```
 
-## Cloudflare Deploy
+## Deploying to Cloudflare
 
-This repo now contains [wrangler.toml](/Users/matousdzivjak/code/github.com/matoous/wiki/wrangler.toml) configured to deploy the generated site as Cloudflare Workers static assets from `dist/`.
+The [Cloudflare CLI](https://developers.cloudflare.com/cf/) deploys `dist/` as static assets for the `wiki` Worker on `workers.dev` and `wiki.dzx.cz`. Worker settings live in `cloudflare.config.ts`.
 
-Local flow:
+Cloudflare Workers Builds runs `npm run build` and `npx cf deploy dist` on pushes to `main`. GitHub Actions checks the build and runs a deployment dry run.
 
-```sh
-cd /Users/matousdzivjak/code/github.com/matoous/wiki
-npm install --ignore-scripts
-npm run build
-npx wrangler login
-npx wrangler deploy
+You can rebuild the site and check the deployment without signing in or uploading files.
+
+```fish
+npm run deploy -- --dry-run
 ```
 
-If you are already authenticated locally, you can verify that with:
+To publish manually, sign in with `cf` once and run the deploy script.
 
-```sh
-npx wrangler whoami
+```fish
+npx cf auth login
+npm run deploy
 ```
-
-CI deploys from `.github/workflows/cd.yaml`. To enable deployment, set this repository secret:
-
-- `CLOUDFLARE_API_TOKEN`
-
-The current `wrangler.toml` deploys to `workers.dev` and binds the Worker to the `wiki.dzx.com` custom domain.
