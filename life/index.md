@@ -77,3 +77,4 @@
 - [Rediscovering Ikigai: What We Got Wrong and How to Find Meaning in Life](https://nesslabs.com/ikigai)
   ![Ikigai diagram](/static/ikigai.png)
 - [How to live an intellectually rich life](https://utsavmamoria.substack.com/p/how-to-live-an-intellectually-rich)
+- [How do we evaluate our lives, at the end? What counts, what matters?](https://jakeseliger.com/2023/07/23/how-do-we-evaluate-our-lives-at-the-end-what-counts-what-matters/)

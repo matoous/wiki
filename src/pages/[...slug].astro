@@ -1,29 +1,21 @@
 ---
 import { render } from "astro:content";
 import BaseLayout from "@layouts/BaseLayout.astro";
-import { getAllPages, getPageByRoute } from "@lib/wiki";
+import { getAllPages, type WikiPage } from "@lib/wiki";
+
+type Props = {
+  page: WikiPage;
+};
 
 export async function getStaticPaths() {
-  const pages = (await getAllPages()).filter((page) => page.route !== "/");
-
+  const pages = await getAllPages();
   return pages.map((page) => ({
-    params: {
-      slug: page.route === "/" ? undefined : page.route.split("/").filter(Boolean).join("/"),
-    },
-    props: {
-      route: page.route,
-    },
+    params: { slug: page.route === "/" ? undefined : page.route.slice(1, -1) },
+    props: { page },
   }));
 }
 
-const route =
-  Astro.props.route ?? (Astro.params.slug ? `/${Astro.params.slug}/` : "/");
-const page = await getPageByRoute(route);
-
-if (!page) {
-  throw new Error(`Missing wiki page for route: ${route}`);
-}
-
+const { page } = Astro.props;
 const { Content } = await render(page.entry);
 ---
 

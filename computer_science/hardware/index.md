@@ -22,6 +22,7 @@
 - [f-secure-foundry/GoKey](https://github.com/f-secure-foundry/GoKey)
 - [Oxide on My Wrist: Hubris on PineTime was the best worst idea](https://artemis.sh/2022/03/28/oxide-hubris-on-pinetime.html)
 - [How Microchips Work](https://exclusivearchitecture.com/03-technical-articles-IC-00-table-of-contents.html)
+- [Making Software - How Does a Screen Work?](https://www.makingsoftware.com/chapters/how-a-screen-works)
 - [FreeRTOS](https://www.freertos.org/) #operating-system #os #rtos
 - [microsoft/IoT-For-Beginners](https://github.com/microsoft/IoT-For-Beginners)
 - [Coffee-Scale](https://github.com/orlopau/coffee-scale)

@@ -9,6 +9,7 @@
 ## Smart home
 
 - [Home Assistant](https://www.home-assistant.io/)
+- [Tessera](https://github.com/MaxGramser/homeassistant_espscreen) - drag-and-drop editor for Home Assistant dashboards on ESP32 touchscreens
 - [Home Automation](https://tynan.com/automatichome/) by Tynan
 - [Using ChatGPT for home automation](https://news.ycombinator.com/item?id=36013571)
 - [Home Automation in 2023](https://tynan.com/home-automation-in-2023/) by Tynan

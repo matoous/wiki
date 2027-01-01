@@ -1,59 +1,66 @@
----
-import IconButton from "@components/IconButton.astro";
-import { Icon } from "astro-icon/components";
----
-
-<dialog id="search-dialog" class="search-dialog" aria-labelledby="search-title">
+<dialog id="search-dialog" class="search-dialog" aria-label="Search the wiki">
   <div class="search-panel">
-    <div class="search-panel-header">
-      <div>
-        <p class="eyebrow">Search</p>
-        <h2 id="search-title">Search the docs</h2>
-      </div>
-      <IconButton id="search-close" label="Close search">
-        <Icon name="lucide:x" aria-hidden="true" />
-      </IconButton>
-    </div>
+    <button
+      type="button"
+      id="search-close"
+      class="search-close"
+      aria-label="Close search"
+    >esc</button>
     <div id="search" />
   </div>
 </dialog>
 
 <script>
   const pagefindWindow = window as Window & {
-    __pagefind?: { initialized: boolean; ui?: unknown };
     PagefindUI?: new (options: {
       element: string;
       showImages: boolean;
       showSubResults: boolean;
+      translations: { search_placeholder: string };
     }) => unknown;
   };
 
-  const searchDialog = document.getElementById("search-dialog") as HTMLDialogElement | null;
+  const searchDialog = document.querySelector<HTMLDialogElement>("#search-dialog");
   const searchClose = document.getElementById("search-close");
-  const searchOpeners = document.querySelectorAll("[data-search-open]");
+  let initialized = false;
 
   const openSearch = () => {
-    if (typeof searchDialog?.showModal === "function") {
-      searchDialog.showModal();
-    } else {
-      searchDialog?.setAttribute("open", "true");
+    if (!searchDialog || searchDialog.open) {
+      return;
     }
 
-    if (!pagefindWindow.__pagefind?.initialized && typeof pagefindWindow.PagefindUI !== "undefined") {
-      pagefindWindow.__pagefind = {
-        initialized: true,
-        ui: new pagefindWindow.PagefindUI({
-          element: "#search",
-          showImages: false,
-          showSubResults: true,
-        }),
-      };
+    if (!initialized && pagefindWindow.PagefindUI) {
+      new pagefindWindow.PagefindUI({
+        element: "#search",
+        showImages: false,
+        showSubResults: true,
+        translations: { search_placeholder: "Search" },
+      });
+      initialized = true;
     }
+
+    searchDialog.showModal();
+    requestAnimationFrame(() => {
+      const input = searchDialog.querySelector<HTMLInputElement>("input");
+      input?.setAttribute("aria-label", "Search the wiki");
+      input?.focus();
+    });
   };
 
-  searchOpeners.forEach((button) => {
-    button.addEventListener("click", openSearch);
+  document.addEventListener("keydown", (event) => {
+    const target = event.target;
+    const isEditing = target instanceof HTMLElement &&
+      (target.isContentEditable || target.closest("input, textarea, select"));
+    const isShortcut = (event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k";
+    const isSlash = event.key === "/" && !event.metaKey && !event.ctrlKey && !event.altKey && !isEditing;
+
+    if ((isShortcut || isSlash) && !searchDialog?.open) {
+      event.preventDefault();
+      openSearch();
+    }
   });
+
+  document.querySelector("[data-search-open]")?.addEventListener("click", openSearch);
 
   searchClose?.addEventListener("click", () => {
     searchDialog?.close();
@@ -68,46 +75,257 @@ import { Icon } from "astro-icon/components";
 
 <style>
   .search-dialog {
-    width: min(var(--container-4xl), calc(100vw - 1.5rem));
+    width: min(32rem, calc(100vw - 2rem));
+    max-height: 76dvh;
+    overflow: hidden;
+    margin: 12dvh auto 0;
     border: 0;
+    border-radius: 1.5rem;
     padding: 0;
-    background: transparent;
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: 0 0 0 1px var(--border), 0 24px 64px -16px #0005;
   }
 
   .search-dialog::backdrop {
-    background: rgba(0, 0, 0, 0.3);
+    background: #181d1629;
+  }
+
+  :global(:root[data-theme="dark"]) .search-dialog::backdrop {
+    background: #0007;
   }
 
   .search-panel {
-    padding: 1.2rem;
-    border: 1px solid var(--border-strong);
+    position: relative;
     background: var(--surface);
   }
 
-  .search-panel-header {
+  .search-close {
+    position: absolute;
+    top: 0;
+    right: 0.75rem;
+    z-index: 10;
     display: flex;
-    justify-content: space-between;
-    gap: 1rem;
     align-items: center;
-    margin-bottom: 1rem;
-  }
-
-  .eyebrow {
-    margin: 0;
+    height: 3rem;
+    padding: 0 0.25rem;
+    border: 0;
+    border-radius: 0.25rem;
+    background: transparent;
     color: var(--text-muted);
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    font-size: var(--text-xs);
-    font-weight: var(--font-weight-semibold);
-    line-height: var(--text-xs--line-height);
+    font-size: 1.125rem;
+    line-height: 1;
+    cursor: pointer;
   }
 
-  .search-panel h2 {
-    margin: 0.15rem 0 0;
+  .search-close:hover {
+    color: var(--text);
+  }
+
+  #search :global(.pagefind-ui__form::before) {
+    width: 1rem;
+    height: 1rem;
+    top: 1rem;
+    left: 1.125rem;
+    background-color: var(--text-muted);
+    opacity: 1;
+  }
+
+  #search :global(.pagefind-ui__search-input) {
+    height: 3rem;
+    padding: 0 6rem 0 2.75rem;
+    /* Reserve Esc space as well as Pagefind's inline Clear-button padding. */
+    padding-right: 6rem !important;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: var(--text);
+    caret-color: var(--accent);
     font-family: var(--font-sans);
-    font-size: var(--text-3xl);
-    font-weight: var(--font-weight-bold);
-    line-height: var(--text-3xl--line-height);
+    font-size: 1.375rem;
+    font-weight: var(--font-weight-normal);
+    letter-spacing: -0.01em;
   }
 
+  #search :global(.pagefind-ui__search-input:focus) {
+    outline: none;
+  }
+
+  #search :global(.pagefind-ui__search-input::placeholder) {
+    color: var(--text-muted);
+    opacity: 0.7;
+  }
+
+  #search :global(.pagefind-ui__search-clear) {
+    top: 0.625rem;
+    right: 3.25rem;
+    height: 1.75rem;
+    padding: 0 0.25rem;
+    border-radius: 0.375rem;
+    background: transparent;
+    color: var(--text-muted);
+    font-size: var(--text-xs);
+  }
+
+  #search :global(.pagefind-ui__search-clear:hover) {
+    background: var(--surface-muted);
+    color: var(--text);
+  }
+
+  #search :global(.pagefind-ui__drawer) {
+    display: block;
+    max-height: calc(76dvh - 3rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-gutter: stable;
+  }
+
+  #search :global(.pagefind-ui__results-area) {
+    min-width: 0;
+    margin: 0;
+    padding: 0 0.5rem 0.5rem;
+    border-top: 1px solid var(--border);
+  }
+
+  #search :global(.pagefind-ui__message) {
+    height: auto;
+    min-height: 0;
+    margin: 0;
+    padding: 0.75rem 0.625rem 0.375rem;
+    color: var(--text-muted);
+    font-size: var(--text-xs);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.4;
+  }
+
+  #search :global(.pagefind-ui__results) {
+    margin: 0;
+    padding: 0;
+  }
+
+  #search :global(.pagefind-ui__result) {
+    display: block;
+    margin: 0.125rem 0;
+    padding: 0;
+    border: 0;
+  }
+
+  #search :global(.pagefind-ui__result-inner) {
+    display: block;
+    margin: 0;
+  }
+
+  #search :global(.pagefind-ui__result-title) {
+    display: block;
+    margin: 0;
+    color: var(--text);
+    font-size: 0.9375rem;
+    font-weight: var(--font-weight-normal);
+    line-height: 1.4;
+  }
+
+  #search :global(.pagefind-ui__result-link),
+  #search :global(.pagefind-ui__result-link:hover) {
+    position: static;
+    color: var(--text);
+    text-decoration: none;
+    font-size: inherit;
+  }
+
+  #search :global(.pagefind-ui__result-link::after) {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 0.75rem;
+  }
+
+  #search :global(.pagefind-ui__result-link:focus-visible) {
+    outline: none;
+  }
+
+  #search :global(.pagefind-ui__result-inner > .pagefind-ui__result-title) {
+    position: relative;
+    padding: 0.75rem 0.625rem 0.375rem;
+    font-size: var(--text-xs);
+    color: var(--text-muted);
+  }
+
+  #search :global(.pagefind-ui__result-inner > .pagefind-ui__result-title a) {
+    color: inherit;
+  }
+
+  #search :global(.pagefind-ui__result-nested) {
+    position: relative;
+    padding: 0.625rem 2.25rem 0.625rem 0.625rem;
+    border-radius: 0.75rem;
+    transition: background-color 100ms ease;
+  }
+
+  #search :global(.pagefind-ui__result-nested .pagefind-ui__result-link::before) {
+    content: none;
+  }
+
+  #search :global(.pagefind-ui__result-nested:hover),
+  #search :global(.pagefind-ui__result-nested:focus-within) {
+    background: color-mix(in srgb, var(--accent) 9%, var(--surface));
+  }
+
+  #search :global(.pagefind-ui__result-nested:focus-within),
+  #search :global(.pagefind-ui__result-inner > .pagefind-ui__result-title:focus-within) {
+    outline: 2px solid var(--focus);
+    outline-offset: -2px;
+    border-radius: 0.75rem;
+  }
+
+  #search :global(.pagefind-ui__result-nested::after) {
+    content: "↵";
+    position: absolute;
+    top: 0.625rem;
+    right: 0.75rem;
+    color: var(--text-muted);
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  #search :global(.pagefind-ui__result-nested:hover::after),
+  #search :global(.pagefind-ui__result-nested:focus-within::after) {
+    opacity: 1;
+  }
+
+  #search :global(.pagefind-ui__result-excerpt) {
+    display: -webkit-box;
+    min-width: 0;
+    margin: 0.25rem 0 0;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    color: var(--text-muted);
+    font-size: 0.8125rem;
+    line-height: 1.5;
+  }
+
+  #search :global(mark) {
+    padding: 0.0625rem;
+    border-radius: 0.1875rem;
+    background: color-mix(in srgb, var(--accent) 22%, transparent);
+    color: var(--text);
+  }
+
+  #search :global(.pagefind-ui__button) {
+    height: auto;
+    margin-top: 0.5rem;
+    padding: 0.625rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--text-muted);
+    font-size: var(--text-xs);
+    font-weight: var(--font-weight-normal);
+  }
+
+  #search :global(.pagefind-ui__button:hover) {
+    border-color: var(--border-strong);
+    background: var(--surface-muted);
+    color: var(--text);
+  }
 </style>

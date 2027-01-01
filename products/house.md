@@ -1,7 +1,7 @@
 # House
 
 - [Respyre](https://gorespyre.com/) - moss facade
-- [Pascal](https://editor.pascal.app/) - 3d design canvas
+- [Pascal](https://www.pascal.app/editor) - 3d design canvas
 
 ## Furniture
 

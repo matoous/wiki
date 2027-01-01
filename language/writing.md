@@ -32,6 +32,7 @@ Example of well written technical paper: [A Mathematical Theory of Communication
 - [Some tactics for writing in public](https://jvns.ca/blog/2023/08/07/tactics-for-writing-in-public/)
 - [The Elements of Style](https://faculty.washington.edu/heagerty/Courses/b572/public/StrunkWhite.pdf)
 - [Harper](https://writewithharper.com/) - The Grammar Checker for Developers
+- [How to Write English Prose](https://thelampmagazine.com/blog/how-to-write-english-prose)
 
 ## Paper Writing
 

@@ -14,3 +14,6 @@
 - [Traffic 101: Packets Mostly Flow](https://slack.engineering/traffic-101-packets-mostly-flow/)
 - [High Performance Browser Networking](https://hpbn.co)
 - [See this page fetch itself, byte by byte, over TLS](https://bytebybyte.dev)
+- [I finally understand Cloudflare Zero Trust tunnels](https://david.coffee/cloudflare-zero-trust-tunnels)
+- [Making Software - Sending and Receiving Data](https://www.makingsoftware.com/chapters/sending-and-receiving-data) - how Ethernet and Wi-Fi move data across a local network.
+- [Making Software - How the Internet Works](https://www.makingsoftware.com/chapters/how-the-internet-works) - how a message gets from your computer to one on the other side of the world.

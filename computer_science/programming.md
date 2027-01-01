@@ -16,6 +16,11 @@
 - [Writing system software: code comments.](http://antirez.com/news/124)
   - different kinds of comments, when to use them and when to avoid them, mostly stuff you will learn yourself by working but with some additional insight nevertheless
 - [What Every Computer Scientist Should Know About Floating-Point Arithmetics](https://perso.ens-lyon.fr/jean-michel.muller/goldberg.pdf)
+- [Floating Point Formatting](https://research.swtch.com/fp-all) by Russ Cox
+  1. [Floating Point to Decimal Conversion is Easy](https://research.swtch.com/ftoa)
+  2. [Pulling a New Proof from Knuth’s Fixed-Point Printer](https://research.swtch.com/fp-knuth)
+  3. [Floating-Point Printing and Parsing Can Be Simple And Fast](https://research.swtch.com/fp)
+  4. [Fast Unrounded Scaling: Proof by Ivy](https://research.swtch.com/fp-proof)
 - [More challenging projects every programmer should try](https://web.eecs.utk.edu/~azh/blog/morechallengingprojects.html)
   - Ray tracing, Key-Value store, Web browser, Stock trading bot
 - [What I learned from Software Engineering at Google](https://swizec.com/blog/what-i-learned-from-software-engineering-at-google/)

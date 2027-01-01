@@ -13,3 +13,5 @@
 - [Time-lock encryption](https://gwern.net/self-decrypting)
 - [Practical Cryptography for Developers](https://cryptobook.nakov.com/)
 - [Elliptic-curve cryptography](https://en.wikipedia.org/wiki/Elliptic-curve_cryptography)
+- [An interactive intro to Elliptic Curve Cryptography (ECC)](https://growingswe.com/blog/elliptic-curve-cryptography)
+- [How Shamir's Secret Sharing Works](https://ente.com/blog/how-shamirs-secret-sharing-works/)

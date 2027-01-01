@@ -19,6 +19,7 @@
 
 ## Books
 
+* [Essential Coding Theory](https://cse.buffalo.edu/faculty/atri/courses/coding-theory/book/web-coding-book.pdf) (PDF) by Venkatesan Guruswami, Atri Rudra and Madhu Sudan
 * [Computer Science Readings](https://github.com/erikgrinaker/readings)
 * [A list of computer-science readings I recommend](https://github.com/amilajack/reading) - _by Amila Welihinda_
 * [Ask HN: What book to read to get a footing in CS theory?](https://news.ycombinator.com/item?id=20729252)
@@ -91,6 +92,8 @@
 - [Hello World - A deep dive into the world of abstraction behind a modern Hello World program.](https://thecoder08.github.io/hello-world.html)
 - [Putting the "You" in CPU](https://github.com/hackclub/putting-the-you-in-cpu) - A technical explainer of how your computer runs programs, from start to finish.
 - [Memory Allocation](https://samwho.dev/memory-allocation/)
+- [Making Software](https://www.makingsoftware.com/chapters) - Dan Hollick's illustrated guide to how computers work, from pixels and fonts to storage and networking.
+- [Making Software - Quantum Computing](https://www.makingsoftware.com/chapters/quantum-computing)
 - [QR Codes](https://typefully.com/DanHollick/qr-codes-T7tLlNi)
 - [GDPR For Developers By Example](https://getparthenon.com/blog/gdpr-for-developers-by-example/)
 - [The Cursed Computer Iceberg Meme](https://suricrasia.online/iceberg/)
@@ -104,6 +107,7 @@
   - Developer docs
   - Testing, CI&CD, and the obvious stuff
 - [Developer Productivity for Humans, Part 7: Software Quality](https://ieeexplore.ieee.org/document/10372494)
+- [Communications of the ACM](https://cacm.acm.org)
 
 ## Conferences
 

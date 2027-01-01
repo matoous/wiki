@@ -8,6 +8,7 @@
 
 ## Resources
 
+- [Neatnik’s Calendar-on-a-Page](https://app.neatnik.net/calendar/) and [Neatocal](https://abetusk.github.io/neatocal/) - print a whole year on one page
 - [Maker's schedule](http://www.paulgraham.com/makersschedule.html)
   - maker's need larger units of time (half a day or so), meetings can blow their whole afternoon by breaking their flow.
 - [Productivity](https://blog.samaltman.com/productivity) by Sam Altman

@@ -1,35 +1,18 @@
 ---
 import IconButton from "@components/IconButton.astro";
+import SearchTrigger from "@components/SearchTrigger.astro";
+import ThemeToggle from "@components/ThemeToggle.astro";
 import { Icon } from "astro-icon/components";
 ---
 
 <header class="page-titlebar" data-pagefind-ignore>
-  <a class="brand" href="/">
-    <span class="brand-mark">Mat's Wiki</span>
-  </a>
-
-  <div class="mobile-actions">
-    <IconButton
-      data-search-open
-      label="Open search"
-      title="Search"
-    >
-      <Icon name="lucide:search" aria-hidden="true" />
+  <a class="brand" href="/">Mat's Wiki</a>
+  <SearchTrigger />
+  <div class="header-actions">
+    <IconButton href="https://github.com/matoous/wiki" label="View wiki on GitHub">
+      <Icon name="lucide:github" aria-hidden="true" />
     </IconButton>
-
-    <IconButton
-      data-theme-toggle
-      label="Switch to light theme"
-      title="Switch theme"
-    >
-      <span class="icon-shell theme-icon-sun" aria-hidden="true">
-        <Icon name="lucide:sun" />
-      </span>
-      <span class="icon-shell theme-icon-moon" aria-hidden="true">
-        <Icon name="lucide:moon" />
-      </span>
-    </IconButton>
-
+    <ThemeToggle />
     <IconButton
       data-sidebar-toggle
       aria-controls="sidebar-panel"
@@ -37,10 +20,10 @@ import { Icon } from "astro-icon/components";
       label="Open navigation menu"
       title="Menu"
     >
-      <span class="icon-shell menu-icon-open" aria-hidden="true">
+      <span class="menu-icon-open" aria-hidden="true">
         <Icon name="lucide:menu" />
       </span>
-      <span class="icon-shell menu-icon-close" aria-hidden="true">
+      <span class="menu-icon-close" aria-hidden="true">
         <Icon name="lucide:x" />
       </span>
     </IconButton>
@@ -48,122 +31,86 @@ import { Icon } from "astro-icon/components";
 </header>
 
 <script>
-  const root = document.documentElement;
-  const sidebarToggles = document.querySelectorAll("[data-sidebar-toggle]");
+  const toggle = document.querySelector<HTMLButtonElement>("[data-sidebar-toggle]");
 
-  const setSidebarOpen = (isOpen: boolean) => {
-    root.dataset.sidebarOpen = isOpen ? "true" : "false";
+  if (toggle) {
+    const setOpen = (open: boolean) => {
+      document.documentElement.toggleAttribute("data-sidebar-open", open);
+      toggle.ariaExpanded = String(open);
+      toggle.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+    };
 
-    sidebarToggles.forEach((button) => {
-      if (button instanceof HTMLButtonElement) {
-        button.setAttribute("aria-expanded", isOpen ? "true" : "false");
-        button.setAttribute(
-          "aria-label",
-          isOpen ? "Close navigation menu" : "Open navigation menu",
-        );
+    toggle.addEventListener("click", () => setOpen(toggle.ariaExpanded !== "true"));
+    document.addEventListener("keydown", (event) => {
+      if (
+        event.key === "Escape" &&
+        toggle.ariaExpanded === "true" &&
+        !document.querySelector("dialog[open]")
+      ) {
+        setOpen(false);
+        toggle.focus();
       }
     });
-  };
-
-  sidebarToggles.forEach((button) => {
-    button.addEventListener("click", () => {
-      setSidebarOpen(root.dataset.sidebarOpen !== "true");
-    });
-  });
-
-  document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") {
-      setSidebarOpen(false);
-    }
-  });
-
-  window.addEventListener("resize", () => {
-    if (window.innerWidth > 960) {
-      setSidebarOpen(false);
-    }
-  });
-
-  setSidebarOpen(false);
+    window.matchMedia("(max-width: 960px)").addEventListener("change", () => setOpen(false));
+  }
 </script>
 
 <style>
   .page-titlebar {
-    grid-column: 1 / 2;
-    grid-row: 1;
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr clamp(2.4rem, 100% - 17rem, 26rem) 1fr;
     align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-    min-width: 0;
-    padding: 1rem 1.2rem;
-    border-right: 1px solid var(--border);
-    border-bottom: 1px solid var(--border);
-    background: var(--surface);
+    padding: 0 1.5rem;
   }
 
   .brand {
+    justify-self: start;
     text-decoration: none;
-  }
-
-  .brand-mark {
-    display: inline-block;
-    font-family: var(--font-sans);
     font-size: var(--text-lg);
     font-weight: var(--font-weight-semibold);
-    line-height: var(--text-lg--line-height);
+    letter-spacing: -0.03em;
   }
 
-  .mobile-actions {
-    display: none;
+  .header-actions {
+    display: flex;
     align-items: center;
+    justify-self: end;
     gap: 0.2rem;
   }
 
-  .icon-shell {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .theme-icon-sun,
-  .menu-icon-close {
+  .menu-icon-close,
+  :global([data-sidebar-open]) .menu-icon-open {
     display: none;
   }
 
-  :global(:root[data-theme="dark"]) .theme-icon-sun {
-    display: inline-block;
+  :global([data-sidebar-open]) .menu-icon-close {
+    display: block;
   }
 
-  :global(:root[data-theme="dark"]) .theme-icon-moon {
-    display: none;
-  }
-
-  :global([data-sidebar-open="true"]) .menu-icon-open {
-    display: none;
-  }
-
-  :global([data-sidebar-open="true"]) .menu-icon-close {
-    display: inline-block;
+  @media (width > 960px) {
+    .header-actions :global([data-sidebar-toggle]) {
+      display: none;
+    }
   }
 
   @media (max-width: 960px) {
     .page-titlebar {
-      grid-column: 1;
-      grid-row: 1;
-      position: sticky;
-      top: 0;
-      z-index: 30;
-      border-right: 0;
-      padding: 0.9rem 1rem;
+      padding: 0 1rem;
     }
 
-    .brand-mark {
+    .brand {
       font-size: var(--text-base);
-      line-height: var(--text-base--line-height);
+    }
+  }
+
+  @media (max-width: 400px) {
+    .page-titlebar {
+      grid-template-columns: 1fr 2.4rem 1fr;
+      padding: 0 0.75rem;
     }
 
-    .mobile-actions {
-      display: inline-flex;
+    .header-actions {
+      gap: 0;
     }
   }
 </style>

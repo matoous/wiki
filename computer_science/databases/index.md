@@ -5,6 +5,11 @@
 
 ## Resources
 
+- [Spanner: Google's Globally Distributed Database](https://static.googleusercontent.com/media/research.google.com/en//archive/spanner-osdi2012.pdf) (PDF, OSDI 2012)
+- [Data Replication Design Spectrum](https://transactional.blog/blog/2024-data-replication-design-spectrum)
+  - with a majority quorum, 3 out of 5 replicas can confirm a write even if the other 2 are slow or down
+  - waiting for all replicas lets you tolerate the same 2 failures with just 3 copies, but writes pause until the system removes failed replicas from the group
+  - Raft combines both approaches. A slow follower can lag behind, but if the leader fails, writes pause until the remaining replicas elect a new one
 - [A future for SQL on the web](https://jlongster.com/future-sql-web) - sqlite in web, faster than IndexedDB
 - [PlanetScale – Database for Developers](https://www.planetscale.com/blog/announcing-planetscale-the-database-for-developers), ([HN](https://news.ycombinator.com/item?id=27197873)) - seems like a super cool piece of technology, will definitely keep an eye on it 👍
   - MySQL compatible, serverless, encryption at rest and more

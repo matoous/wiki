@@ -8,14 +8,12 @@ const wiki = defineCollection({
     generateId: ({ entry }) => entry.replace(/\.md$/u, ""),
     pattern: [
       "{README,ideas,other,random}.md",
-      "{computer_science,design,economics,food,history,language,life,math,meta,movies,music,nature,photography,politics,products,reading,science,sports,travel,work}/**/*.md",
+      "{computer_science,design,economics,food,history,language,life,math,meta,movies,music,nature,photography,politics,products,puzzles,reading,science,sports,travel,work}/**/*.md",
     ],
   }),
-  schema: z
-    .object({
-      title: z.string().optional(),
-    })
-    .passthrough(),
+  schema: z.looseObject({
+    title: z.string().optional(),
+  }),
 });
 
 export const collections = { wiki };

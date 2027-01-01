@@ -29,6 +29,7 @@
 
 ## Resources
 
+- [Aerodynamic drag in small cyclist formations: how to best shield the protected rider?](https://www.urbanphysics.net/2025_Formation_Paper_Preprint_v1.pdf) (preprint, PDF)
 - [Riding the FORGOTTEN 100 Year Old Gravel Road Lost in the Norwegian Mountains](https://youtu.be/pqHyZyvI0-I)
 - [cyclingcols](https://www.cyclingcols.com/) - hill profiles and more
 - [Cycling Trip Logistics](https://www.peterispedaling.com/blog/wrap-up-trip-logistics)

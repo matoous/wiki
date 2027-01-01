@@ -8,38 +8,34 @@ type Props = {
 const { items } = Astro.props;
 ---
 
-<div class="breadcrumbs-bar" data-pagefind-ignore>
-  <nav aria-label="Breadcrumb">
-    <ol class="breadcrumbs">
-      {
-        items.map((item) => (
-          <li>
-            <a href={item.route}>{item.title}</a>
-          </li>
-        ))
-      }
-    </ol>
-  </nav>
-</div>
+<nav class="panel breadcrumbs-bar" aria-label="Breadcrumb" data-pagefind-ignore>
+  <ol class="breadcrumbs">
+    {
+      items.map((item) => (
+        <li>
+          {item.route ? <a href={item.route}>{item.title}</a> : item.title}
+        </li>
+      ))
+    }
+  </ol>
+</nav>
 
 <style>
   .breadcrumbs-bar {
-    grid-column: 2 / 4;
-    grid-row: 2;
-    min-width: 0;
-    padding: 0.3rem 0.5rem;
-    border-bottom: 1px solid var(--border);
-    background: var(--surface);
+    grid-area: breadcrumbs;
+    padding: 0.75rem 1.25rem;
+    overflow-x: auto;
   }
 
   .breadcrumbs {
     display: flex;
-    flex-wrap: wrap;
+    white-space: nowrap;
+    color: var(--text-muted);
     gap: 0.5rem;
     list-style: none;
     margin: 0;
     padding: 0;
-    font-size: var(--text-sm);
+    font-size: var(--text-xs);
     line-height: var(--text-sm--line-height);
   }
 
@@ -51,18 +47,9 @@ const { items } = Astro.props;
 
   .breadcrumbs a {
     text-decoration: none;
-    color: var(--text-muted);
   }
 
   .breadcrumbs li:last-child a {
     color: var(--text);
-  }
-
-  @media (max-width: 960px) {
-    .breadcrumbs-bar {
-      grid-column: 1;
-      grid-row: 2;
-      border-right: 0;
-    }
   }
 </style>

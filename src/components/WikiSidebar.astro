@@ -1,58 +1,43 @@
 ---
 import SidebarTree from "@components/SidebarTree.astro";
-import type { WikiNode } from "@lib/wiki";
+import type { WikiPage } from "@lib/wiki";
 
 type Props = {
-  nodes: WikiNode[];
-  currentRoute: string;
-  activeParents: Set<string>;
+  page: WikiPage;
 };
 
-const { nodes, currentRoute, activeParents } = Astro.props;
+const { page } = Astro.props;
+const expanded = new Set(page.breadcrumbs.map((item) => item.path));
 ---
 
-<aside id="sidebar-panel" class="sidebar" data-pagefind-ignore>
-  <div id="sidebar-inner" class="sidebar-inner">
-    <SidebarTree nodes={nodes} currentRoute={currentRoute} activeParents={activeParents} />
-  </div>
+<aside id="sidebar-panel" class="panel sidebar" data-pagefind-ignore>
+  <nav class="panel-scroll" aria-label="Wiki navigation">
+    <SidebarTree nodes={page.navigation} currentRoute={page.route} expanded={expanded} />
+  </nav>
 </aside>
 
 <style>
   .sidebar {
-    grid-column: 1 / 2;
-    grid-row: 2 / 4;
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-    min-height: 0;
-    border-right: 1px solid var(--border);
-    background: var(--surface);
+    grid-area: sidebar;
   }
 
-  .sidebar-inner {
-    min-height: 0;
-    padding: 0.9rem;
-    overflow: auto;
+  nav {
+    padding: 1rem;
   }
 
   @media (max-width: 960px) {
     .sidebar {
+      grid-area: 1 / 1 / -1 / -1;
       display: none;
-      position: fixed;
-      top: var(--mobile-header-height, 4.2rem);
-      bottom: 0;
-      left: 0;
-      z-index: 40;
-      width: 100%;
-      max-width: 100%;
-      border-right: 0;
-      border-top: 1px solid var(--border);
-      border-bottom: 0;
-      box-shadow: none;
+      z-index: 1;
     }
 
-    :global([data-sidebar-open="true"]) .sidebar {
-      display: flex;
+    nav {
+      padding: 1.5rem;
+    }
+
+    :global([data-sidebar-open]) .sidebar {
+      display: block;
     }
   }
 </style>

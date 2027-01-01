@@ -12,6 +12,8 @@ In general, I try to follow these rules:
 ## Glossary
 
 - **FMI** - Financial Market Infrastructure
+- **[Novation](https://www.investopedia.com/terms/n/novation.asp)** - when everyone involved agrees to replace an existing contract with a new one, often so that a new party takes over another party's rights and obligations.
+- **[Price–earnings ratio (P/E)](https://en.wikipedia.org/wiki/Price–earnings_ratio)** - the share price divided by annual earnings per share. A P/E of 20 means investors pay $20 for every $1 the company earns in a year.
 
 ## Notes
 
@@ -50,6 +52,9 @@ In general, I try to follow these rules:
 - [Can the Visa-Mastercard duopoly be broken?](https://www.economist.com/finance-and-economics/2022/08/17/can-the-visa-mastercard-duopoly-be-broken)
 - [Accounting For Developers, Part I](https://www.moderntreasury.com/journal/accounting-for-developers-part-i)
 - [The Games People Play With Cash Flow](https://commoncog.com/cash-flow-games/)
+  - a business can be profitable and still run out of money if bills are due before customers pay
+  - whether you need to raise money depends on how much you have to spend up front and how long it takes to earn it back
+  - one restaurant used reservation deposits to pay its suppliers in advance and got an offer of $18 instead of $34 per pound of beef
 - [Bits about Money](https://www.bitsaboutmoney.com) #money #finance #blog
 - [Pricing Money](http://www.jdawiseman.com/books/pricing-money/Pricing_Money_JDAWiseman.html) - A Beginner's GUide to Money, Bonds, Futures and Swaps #book #finance #money
   - and the [HN Discussion](https://news.ycombinator.com/item?id=36358754)

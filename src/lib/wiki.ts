@@ -1,87 +1,79 @@
-import type { CollectionEntry } from "astro:content";
-import { getCollection } from "astro:content";
+import { type CollectionEntry, getCollection } from "astro:content";
 
 export type WikiPage = {
-  entry: WikiEntry;
+  entry: CollectionEntry<"wiki">;
   route: string;
   title: string;
-  htmlTitle: string;
   excerpt: string;
-  tags: string[];
   breadcrumbs: BreadcrumbItem[];
-  children: WikiNode[];
-};
-
-export type WikiNode = {
-  title: string;
-  route: string;
-  children: WikiNode[];
+  navigation: WikiNode[];
 };
 
 export type BreadcrumbItem = {
+  path: string;
   title: string;
-  route: string;
+  route?: string;
 };
 
-type WikiEntry = CollectionEntry<"wiki">;
-
-type WikiRecord = {
-  entry: WikiEntry;
-  route: string;
-  title: string;
-  excerpt: string;
-  tags: string[];
+export type WikiNode = BreadcrumbItem & {
+  children: WikiNode[];
 };
-
-let cachedPagesPromise: Promise<WikiPage[]> | null = null;
 
 export async function getAllPages(): Promise<WikiPage[]> {
-  if (!cachedPagesPromise) {
-    cachedPagesPromise = loadPages();
+  const pages = (await getCollection("wiki")).map((entry) => ({
+    entry,
+    route: entryIdToRoute(entry.id),
+    title: extractTitle(entry.body ?? "", entry.data.title, entry.id),
+    excerpt: extractExcerpt(entry.body ?? ""),
+  }));
+  const byRoute = new Map(pages.map((page) => [page.route, page]));
+  const home = byRoute.get("/");
+  if (!home) {
+    throw new Error("Missing wiki homepage for route: /");
   }
 
-  return cachedPagesPromise;
+  const navigation: WikiNode[] = [];
+  const result = pages.map((page) => {
+    const breadcrumbs: BreadcrumbItem[] = [
+      { path: "/", title: home.title, route: "/" },
+    ];
+    let siblings = navigation;
+    let path = "/";
+
+    for (const segment of page.route.split("/").filter(Boolean)) {
+      path += `${segment}/`;
+      let node = siblings.find((item) => item.path === path);
+      if (!node) {
+        // Some folders use a namesake page (reading/reading.md) instead of index.md.
+        const target = byRoute.get(path) ?? byRoute.get(`${path}${segment}/`);
+        node = {
+          path,
+          title: target?.title ?? humanizeId(segment),
+          route: target?.route,
+          children: [],
+        };
+        siblings.push(node);
+      }
+
+      breadcrumbs.push(node);
+      if (node.route === page.route) {
+        break;
+      }
+      siblings = node.children;
+    }
+
+    return { ...page, breadcrumbs, navigation };
+  });
+
+  sortNavigation(navigation);
+  return result;
 }
 
-export async function getPageByRoute(
-  route: string,
-): Promise<WikiPage | undefined> {
-  const pages = await getAllPages();
-  return pages.find((page) => page.route === route);
-}
-
-async function loadPages(): Promise<WikiPage[]> {
-  const pageRecords = (await getCollection("wiki"))
-    .map((entry) => parsePage(entry))
-    .sort((left, right) => left.route.localeCompare(right.route));
-
-  const titleByRoute = new Map(
-    pageRecords.map((page) => [page.route, page.title]),
-  );
-  const tree = buildTree(pageRecords);
-
-  return pageRecords.map((page) => ({
-    ...page,
-    htmlTitle: `${page.title} | Matt's Wiki`,
-    breadcrumbs: buildBreadcrumbs(page, titleByRoute),
-    children: tree,
-  }));
-}
-
-function parsePage(entry: WikiEntry): WikiRecord {
-  const content = entry.body ?? "";
-  const route = entryIdToRoute(entry.id);
-  const title = extractTitle(content, entry.data.title, entry.id);
-  const excerpt = extractExcerpt(content);
-  const tags = route === "/" ? [] : route.split("/").filter(Boolean);
-
-  return {
-    entry,
-    route,
-    title,
-    excerpt,
-    tags,
-  };
+function sortNavigation(nodes: WikiNode[]) {
+  nodes.sort((left, right) => left.title.localeCompare(right.title));
+  for (const node of nodes) {
+    sortNavigation(node.children);
+  }
 }
 
 function entryIdToRoute(id: string): string {
@@ -132,69 +124,4 @@ function extractExcerpt(content: string): string {
     .trim();
 
   return cleaned.slice(0, 180);
-}
-
-function buildTree(pages: WikiRecord[]): WikiNode[] {
-  const buildChildren = (parentRoute: string): WikiNode[] => {
-    const depth =
-      parentRoute === "/"
-        ? 1
-        : parentRoute.split("/").filter(Boolean).length + 1;
-
-    return pages
-      .filter((page) => page.route !== "/")
-      .filter((page) =>
-        page.route.startsWith(parentRoute === "/" ? "/" : parentRoute),
-      )
-      .filter((page) => page.route.split("/").filter(Boolean).length === depth)
-      .filter((page) => {
-        if (parentRoute === "/") {
-          return page.route.split("/").filter(Boolean).length === 1;
-        }
-        return page.route.startsWith(parentRoute) && page.route !== parentRoute;
-      })
-      .sort((left, right) => left.title.localeCompare(right.title))
-      .map((page) => ({
-        title: page.title,
-        route: page.route,
-        children: buildChildren(page.route),
-      }));
-  };
-
-  const root = pages.find((page) => page.route === "/");
-  if (!root) {
-    return [];
-  }
-
-  return buildChildren(root.route);
-}
-
-function buildBreadcrumbs(
-  page: WikiRecord,
-  titleByRoute: Map<string, string>,
-): BreadcrumbItem[] {
-  if (page.route === "/") {
-    return [{ title: page.title, route: "/" }];
-  }
-
-  const segments = page.route.split("/").filter(Boolean);
-  const breadcrumbs: BreadcrumbItem[] = [
-    { title: titleByRoute.get("/") ?? "Wiki", route: "/" },
-  ];
-
-  for (let index = 0; index < segments.length; index += 1) {
-    const route = `/${segments.slice(0, index + 1).join("/")}/`;
-    breadcrumbs.push({
-      title: titleByRoute.get(route) ?? humanizeSegment(segments[index]),
-      route,
-    });
-  }
-
-  return breadcrumbs;
-}
-
-function humanizeSegment(segment: string): string {
-  return segment
-    .replace(/[-_]+/gu, " ")
-    .replace(/\b\w/gu, (char) => char.toUpperCase());
 }

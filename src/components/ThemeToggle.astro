@@ -1,114 +1,45 @@
 ---
+import IconButton from "@components/IconButton.astro";
 import { Icon } from "astro-icon/components";
 ---
 
-<div class="theme-slot" data-pagefind-ignore>
-  <button
-    type="button"
-    class="theme-toggle"
-    data-theme-toggle
-    aria-label="Switch to light theme"
-    title="Switch theme"
-  >
-    <Icon class="theme-icon theme-icon-sun" name="lucide:sun" aria-hidden="true" />
-    <Icon class="theme-icon theme-icon-moon" name="lucide:moon" aria-hidden="true" />
-  </button>
-</div>
+<IconButton data-theme-toggle label="Switch to dark theme">
+  <span class="theme-icon-sun" aria-hidden="true">
+    <Icon name="lucide:sun" />
+  </span>
+  <span class="theme-icon-moon" aria-hidden="true">
+    <Icon name="lucide:moon" />
+  </span>
+</IconButton>
 
 <script>
   const root = document.documentElement;
-  const themeToggles = document.querySelectorAll("[data-theme-toggle]");
+  const toggle = document.querySelector<HTMLButtonElement>("[data-theme-toggle]");
 
-  const applyTheme = (theme: string) => {
-    root.dataset.theme = theme;
-    const nextTheme = theme === "dark" ? "light" : "dark";
-
-    themeToggles.forEach((button) => {
-      if (button instanceof HTMLButtonElement) {
-        button.setAttribute("aria-label", `Switch to ${nextTheme} theme`);
-        button.title = `Switch to ${nextTheme} theme`;
-      }
-    });
-  };
-
-  applyTheme(localStorage.getItem("theme-preference") || "dark");
-
-  themeToggles.forEach((button) => {
-    button.addEventListener("click", () => {
+  if (toggle) {
+    const updateLabel = () => {
       const nextTheme = root.dataset.theme === "dark" ? "light" : "dark";
-      localStorage.setItem("theme-preference", nextTheme);
-      applyTheme(nextTheme);
+      toggle.title = `Switch to ${nextTheme} theme`;
+      toggle.setAttribute("aria-label", toggle.title);
+    };
+
+    updateLabel();
+    toggle.addEventListener("click", () => {
+      const theme = root.dataset.theme === "dark" ? "light" : "dark";
+      root.dataset.theme = theme;
+      localStorage.setItem("theme-preference", theme);
+      updateLabel();
     });
-  });
+  }
 </script>
 
 <style>
-  .theme-slot {
-    grid-column: 3 / 4;
-    grid-row: 1;
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    min-width: 0;
-    padding: 0.85rem 1rem;
-    border-bottom: 1px solid var(--border);
-    background: var(--surface);
-  }
-
-  .theme-toggle {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 2rem;
-    height: 2rem;
-    padding: 0;
-    appearance: none;
-    border: 0;
-    border-radius: 999px;
-    background: transparent;
-    color: var(--text-muted);
-    cursor: pointer;
-    transition:
-      color 180ms ease,
-      background-color 180ms ease,
-      transform 180ms ease;
-  }
-
-  .theme-toggle:hover,
-  .theme-toggle:focus-visible {
-    color: var(--text);
-    background: var(--surface-muted);
-  }
-
-  .theme-toggle:focus-visible {
-    outline: 1px solid var(--border-strong);
-    outline-offset: 2px;
-  }
-
-  .theme-toggle:active {
-    transform: scale(0.96);
-  }
-
-  .theme-icon {
-    width: 18px;
-    height: 18px;
-  }
-
-  .theme-icon-sun {
-    display: none;
-  }
-
-  :global(:root[data-theme="dark"]) .theme-icon-sun {
-    display: inline-block;
-  }
-
+  .theme-icon-sun,
   :global(:root[data-theme="dark"]) .theme-icon-moon {
     display: none;
   }
 
-  @media (max-width: 960px) {
-    .theme-slot {
-      display: none;
-    }
+  :global(:root[data-theme="dark"]) .theme-icon-sun {
+    display: block;
   }
 </style>

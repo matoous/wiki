@@ -1,16 +1,25 @@
 ---
-const { label, title = label, class: className, type = "button", ...attrs } = Astro.props;
+import type { HTMLAttributes } from "astro/types";
+
+type Props = Omit<HTMLAttributes<"a" | "button">, "type"> & {
+  label: string;
+  href?: string;
+};
+
+const { href, label, title = label, class: className, ...attrs } = Astro.props;
+const Tag = href ? "a" : "button";
 ---
 
-<button
-  type={type}
+<Tag
+  href={href}
+  type={href ? undefined : "button"}
   class:list={["icon-button", className]}
   aria-label={label}
   title={title}
   {...attrs}
 >
   <slot />
-</button>
+</Tag>
 
 <style>
   .icon-button {

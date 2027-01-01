@@ -5,6 +5,7 @@
 ## Books
 
 - [Algorithms for Decision Making](https://algorithmsbook.com/)
+- [Algorithms for Modern Hardware](https://en.algorithmica.org/hpc/)
 - [The many flavors of hashing](https://notes.volution.ro/v1/2022/07/notes/1290a79c/)
 
 ## Time Complexity
