@@ -40,6 +40,21 @@ npm ci --ignore-scripts
 npm run build
 ```
 
+### Checking links
+
+After building the site, run these checks with [Lychee 0.25.0](https://github.com/lycheeverse/lychee/releases/tag/lychee-v0.25.0) on your PATH.
+
+```fish
+npm run check:links
+npm run check:links:external
+```
+
+The first command checks local files and anchors offline. A broken internal link fails CI.
+The second checks external URLs and prints Lychee's Markdown report. Lychee skips private addresses and unsupported sites such as Twitter.
+
+On pull requests, CI compares the rendered site with the base commit and reports new external link failures in the Actions summary. These failures do not block merging.
+Every Monday at 05:23 UTC, the weekly workflow checks external links and updates a GitHub issue with the same report.
+
 ### Reading the wiki as Markdown
 
 Every article has an `index.md` file. [Browse the Markdown index](/llms.txt) or request Markdown at an article's usual URL.

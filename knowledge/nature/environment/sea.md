@@ -6,8 +6,7 @@
 
 ## Resources
 
-- [It’s Time to Redefine What Sustainable Fishing Means (2020)](http://oceans.nautil.us/article/600/its-time-to-redefine-what-sustainable-fishing-means) ([HN](https://news.ycombinator.com/item?id=24156319))
-- [Oceans on Nautilus](http://oceans.nautil.us/) - Explore ocean science, conservation and culture.
+- [It’s Time to Redefine What Sustainable Fishing Means (2020)](https://nautil.us/its-time-to-redefine-what-sustainable-fishing-means-237919/) ([HN](https://news.ycombinator.com/item?id=24156319))
 - [Saildrone](https://www.saildrone.com/) - Redefining Ocean Data Collection.
 - [HN: Popular seafood species in sharp decline around the world (2020)](https://news.ycombinator.com/item?id=24199767)
 - [Bubble barriers: a smart solution to plastic pollution](https://thegreatbubblebarrier.com/en/) ([HN](https://news.ycombinator.com/item?id=24480289))

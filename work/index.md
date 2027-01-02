@@ -6,7 +6,7 @@ _Get it done_ - the mandate of your job is not _do the best you can_ but _get it
 
 [_Bikeshedding_](https://en.wikipedia.org/wiki/Law_of_triviality) (also _Law of triviality_) - tendency to devote a disproportionate amount of our time to menial and trivial matters while leaving important matters unattended.
 
-[_Truck Factor_ (TF)](http://aserg.labsoft.dcc.ufmg.br/truckfactor/) is a tool to identify concentration of knowledge in software development environments. It states the minimal number of developers that have to be hit by a truck (or quit) before a project is incapacitated.
+[_Truck Factor_ (TF)](https://github.com/aserg-ufmg/Truck-Factor) is a tool to identify concentration of knowledge in software development environments. It states the minimal number of developers that have to be hit by a truck (or quit) before a project is incapacitated.
 
 ## Resources
 
@@ -64,7 +64,7 @@ _Get it done_ - the mandate of your job is not _do the best you can_ but _get it
     - What did you do yesterday?
     - What are you planning to do today?
     - Are you facing any blockers?  
-- [Addressing Tech Debt](https://newsletter.abinoda.com/p/tech-debt)
+- [Addressing Tech Debt](https://newsletter.getdx.com/p/tech-debt)
 - [The 25 Percent Rule for Tackling Technical Debt](https://shopify.engineering/technical-debt-25-percent-rule)
 - [**Cynefin** for Developers](https://lizkeogh.com/cynefin-for-developers/)
   - classifies 4 kinds of problems:

@@ -21,7 +21,7 @@ nix profile install github:helix-editor/helix#snippet_placeholder
 ## Home-manager
 
 - [home-manager](https://github.com/nix-community/home-manager)
-  - [Home manager options](https://mipmip.github.io/home-manager-option-search/)
+  - [Home manager options](https://home-manager-options.extranix.com/)
 - [Setting up a development environment with Nix and Home Manager](https://www.rousette.org.uk/archives/setting-up-a-development-environment-with-nix-and-home-manager/)
 - [Tutorial: Getting started with Home Manager for Nix](https://ghedam.at/24353/tutorial-getting-started-with-home-manager-for-nix)
 - [Using Nix on macOS](https://checkoway.net/musings/nix/) by Stephen Checkoway

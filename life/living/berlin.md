@@ -8,7 +8,7 @@
 - [Living on a Software Engineering Salary in Berlin, Germany](https://themakingofamillionaire.com/living-on-a-software-engineering-salary-in-berlin-germany-971eaf062593)
 - [German TV tax – What to do about the Rundfunkbeitrag letter](https://www.settle-in-berlin.com/german-tv-tax-rundfunkbeitrag-ard-zdf-letter/)
 - [How to file a tax declaration in Germany (2022)](https://www.simplegermany.com/tax-declaration-germany/)
-  - [SteuerGo](https://www.steuergo.de/en/) to fill the tax declaration
+  - [SteuerGo](https://www.steuergo.de/en) to fill the tax declaration
 - [How to Adult in Berlin](https://www.der-burtchen.de/2022/07/how-to-adult-in-berlin/)
 - [How to found a company in Germany: 14 "easy" steps and lots of pain](https://eidel.io/how-to-found-a-company-in-germany-14-easy-steps-and-lots-of-pain/)
 

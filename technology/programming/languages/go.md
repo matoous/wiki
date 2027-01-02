@@ -18,7 +18,7 @@
 
 - [Go8](https://github.com/gmhafiz/go8) - Go + Postgres + Chi Router + sqlx, unit testing Starter Kit for API Development.
 - [xo](https://github.com/xo/xo) - Command-line tool to generate Go code based on a database schema or a custom query.
-- [pprof++: A Go Profiler with Hardware Performance Monitoring](https://eng.uber.com/pprof-go-profiler/)
+- [pprof++: A Go Profiler with Hardware Performance Monitoring](https://www.uber.com/us/en/blog/pprof-go-profiler/)
 - [rf](https://pkg.go.dev/rsc.io/rf) - experimental refactoring tool
 - [Colima](https://github.com/abiosoft/colima) - Container runtimes on macOS (and Linux) with minimal setup 
 - [lensm](https://github.com/loov/lensm) - Go assembly and source viewer
@@ -62,7 +62,7 @@
 - [Functional Options are named args on steroids](https://blog.uptrace.dev/posts/go-functional-options-named-args.html#bool-options)
 - [Package names](https://go.dev/blog/package-names)
 - [Style guideline for Go packages](https://rakyll.org/style-packages/)
-- [Data Race Patterns in Go](https://eng.uber.com/data-race-patterns-in-go/)
+- [Data Race Patterns in Go](https://www.uber.com/us/en/blog/data-race-patterns-in-go/)
 - [Go Proverbs](https://go-proverbs.github.io/)
 - [Debugging WebAssembly from Go sources in Chrome DevTools](https://blog.noops.land/debugging-webAssembly-from-go-sources-in-chrome-devtools)
 - [Optimizing Your Programs with Continuous Profiling](https://www.polarsignals.com/blog/posts/2022/08/30/optimizing-with-continuous-profiling/)

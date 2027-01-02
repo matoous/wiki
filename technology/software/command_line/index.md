@@ -63,7 +63,6 @@ Programs and tools provide many features that can speed things up but first one 
 - [docopt](http://docopt.org/) - Command-line interface description language
 - [Text processing in the shell](https://blog.balthazar-rouberol.com/text-processing-in-the-shell)
 - [Awesome Console Services](https://github.com/chubin/awesome-console-services)
-- [cli.fan blog](https://cli.fan/posts/introduction/) - [Introduction](https://cli.fan/posts/introduction/).
 - [One Things Well blog](https://onethingwell.org/) - Weblog about simple, useful software.
 - [Terminals Are Sexy](https://terminalsare.sexy/) - Curated list of Terminal frameworks, plugins & resources for CLI lovers.
 - [Inconsolation](https://inconsolation.wordpress.com/) - Adventures with lightweight and minimalist software for Linux.
@@ -89,10 +88,9 @@ Programs and tools provide many features that can speed things up but first one 
 - [dasel](https://github.com/TomWright/dasel) - Allows you to query and modify data structures using selector strings.
 - [You Don't Need GUI](https://github.com/you-dont-need/You-Dont-Need-GUI) - CLI commands as alternatives to GU.
 - [nq](https://github.com/leahneukirchen/nq) - Utils for creating lightweight job queue systems. ([HN](https://news.ycombinator.com/item?id=25920517))
-- [Building Rich Terminal Dashboards (2021)](https://www.willmcgugan.com/blog/tech/post/building-rich-terminal-dashboards/) ([HN](https://news.ycombinator.com/item?id=26149488))
+- [HN: Building Rich Terminal Dashboards (2021)](https://news.ycombinator.com/item?id=26149488)
 - [frawk](https://github.com/ezrosent/frawk) - JITted and SIMD-optimized AWK written in Rust. ([Lobsters](https://lobste.rs/s/bdzlsu/frawk_jitted_simd_optimized_awk_written))
 - [Linux Terminal Tools](https://ketancmaheshwari.github.io/pdfs/LPT_LISA.pdf)
-- [Pocco81 Dotfiles](https://github.com/Pocco81/TheSupercalifragilisticexpialidociousDots)
 - [Bash-Oneliner](https://github.com/onceupon/Bash-Oneliner)
 - [chubin/awesome-console-services](https://github.com/chubin/awesome-console-services)
 - [ifconfig.co](https://ifconfig.co) - get IP address, geo location, and more. Can be easily called from command line.
@@ -104,7 +102,7 @@ Programs and tools provide many features that can speed things up but first one 
   - colors, emojis, and layout
   - loading indicators
 - [What happens when you press a key in your terminal?](https://jvns.ca/blog/2022/07/20/pseudoterminals/)
-- [Development Environments](https://phaazon.net/blog/development-environments) - how should we be developing in modern era?
+- [Development Environments](https://phaazon.net/blog/development-environments.html) - how should we be developing in modern era?
 - [Nushell - Coming from Bash](https://www.nushell.sh/book/coming_from_bash.html)
 - [Linux Crisis Tools](https://www.brendangregg.com/blog/2024-03-24/linux-crisis-tools.html) - linux tools for debugging and crisis diagnosis #linux
 - [Déjà vu: Ghostly CVEs in my terminal title](https://dgl.cx/2024/12/ghostty-terminal-title) #security

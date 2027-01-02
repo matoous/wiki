@@ -32,13 +32,13 @@
 - [Reference checklist for going to production](https://github.com/mtdvio/going-to-production)
 - [Sysdig](https://sysdig.com/) - Security, Compliance & Performance for your Devops Workflows.
 - [A List of Skills and PracticesWe Use to Train Our DevOps Internally (2020)](https://blog.maddevs.io/devops-engineers-in-mad-devs-449ded5221b6)
-- [Bridgecrew](https://bridgecrew.io/) - Codified cloud security for DevOps. ([GitHub](https://github.com/bridgecrewio))
+- [Bridgecrew](https://github.com/bridgecrewio) - Cloud security tools for DevOps.
 - [You Reap What You Code (2020)](https://ferd.ca/you-reap-what-you-code.html)
 - [Ask HN: Has anyone moved from Kubernetes to Nomad? (2020)](https://news.ycombinator.com/item?id=24865707)
 - [Gravitational](https://gravitational.com/) - Remote Access and Secure Deployments.
 - [DeployHQ](https://www.deployhq.com/) - Automatically build and deploy code from your repositories.
 - [Cooking Infrastructure by Chef](http://chef.leopard.in.ua/) ([Code](https://github.com/le0pard/chef_book))
-- [Unleash](https://github.com/Unleash/unleash) - Open source feature toggle service. ([Web](https://unleash.github.io/))
+- [Unleash](https://github.com/Unleash/unleash) - Open source feature toggle service. ([Web](https://www.getunleash.io/))
 - [The golden age of configuration languages (2020)](https://cosminilie.ro/posts/evolution-of-configuration-languages/) ([HN](https://news.ycombinator.com/item?id=25160461))
 - [School of SRE](https://linkedin.github.io/school-of-sre/) ([Code](https://github.com/linkedin/school-of-sre))
 - [Christine Dodrill: ex-SRE, Lightspeed (2020)](https://reliability.substack.com/p/software-at-scale-002-christine-dodrill)

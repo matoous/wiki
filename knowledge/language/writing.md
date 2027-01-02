@@ -40,6 +40,6 @@ Example of well written technical paper: [A Mathematical Theory of Communication
 
 ## Short stories
 
-- [They're Made out of Meat](https://www.mit.edu/people/dpolicar/writing/prose/text/thinkingMeat.html)
+- [They're Made out of Meat](https://web.mit.edu/dpolicar/www/writing/prose/text/thinkingMeat.html)
 
 See also [Technical Writing](/technology/programming/technical_writing/) and [Blogging](/miscellaneous/meta/blogging/).

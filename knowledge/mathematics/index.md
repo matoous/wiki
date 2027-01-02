@@ -8,14 +8,13 @@
   - [Quaternions and 3d rotation, explained interactively (video)](https://youtu.be/zjMuIxRvygQ?si=4LvYANrmsuy5lwIt)
 - [Immersive Linear Algebra](http://immersivemath.com/ila/index.html) #linear-algebra
 - [Mathematics Cheat Sheet](https://ourway.keybase.pub/mathematics_cheat_sheet.pdf)
-- [A Programmer’s Introduction to Mathematics](https://www.bit-101.com/blog/2021/08/a-programmers-introduction-to-mathematics/)
+- [A Programmer’s Introduction to Mathematics](https://www.bit-101.com/2017/2021/08/a-programmers-introduction-to-mathematics/)
 - [Math Foundations from Scratch](https://learnaifromscratch.github.io/math.html)
-- [Open Textbook Initiative](https://aimath.org/textbooks/)
+- [Open Textbook Initiative](https://textbooks.aimath.org/)
 - [Heuristics That Almost Always Work](https://astralcodexten.substack.com/p/heuristics-that-almost-always-work)
 - [Making Software - Drawing Curves](https://www.makingsoftware.com/chapters/drawing-curves)
 - [A Primer on Bézier Curves](https://pomax.github.io/bezierinfo/#introduction)
   - `{\displaystyle \mathbf {B} (t)=(1-t)^{2}\mathbf {P}_{0} + 2(1-t)t\mathbf {P}_{1} + t^{2}\mathbf {P}_{2},\ 0\leq t\leq 1.}`
-- [Manga Guide Series](https://www.ohmsha.co.jp/english/manga.htm)
 - [Measuring Goodhart’s Law](https://openai.com/blog/measuring-goodharts-law/)
 - [Self Studying the MIT Applied Math Curriculum](https://www.smallstepcap.com/self-studying-the-mit-applied-math-curriculum/)
 - [MIT Open Course - Mathematics](https://ocw.mit.edu/courses/mathematics/)
@@ -24,7 +23,7 @@
 - [Online Mathematics Textbooks](https://people.math.gatech.edu/~cain/textbooks/onlinebooks.html)
 - [Free Programming Books - Mathematics](https://github.com/EbookFoundation/free-programming-books/blob/main/books/free-programming-books-subjects.md#mathematics)
 - [Awesome Math](https://github.com/rossant/awesome-math)
-- [Manga Guide Series](https://www.ohmsha.co.jp/english/manga.htm)
+- [Manga Guide Series (in Japanese)](https://www.ohmsha.co.jp/book/series/manga_guide.html)
 - [Ask HN: How to learn math from zero for adults?](https://news.ycombinator.com/item?id=31539549)
 - [The Animated Elliptic Curve](https://curves.xargs.org) #cryptography
 - [What Is an Eigenvalue?](https://nhigham.com/2022/11/08/what-is-an-eigenvalue/)

@@ -2,10 +2,10 @@
 
 ## Gear
 
-- **Race shoes**: [Nike Zoom Fly 3](https://www.nike.com/t/zoom-fly-3-mens-running-shoe-xCbsJ0/AT8240-007)
+- **Race shoes**: Nike Zoom Fly 3
 - **Training shoes**: [Saucony Triumph 18](https://www.saucony.com/en/triumph-18/)
-- **Trail shoes**: [Altra Lone Peak 5](https://www.altrarunning.eu/eu/m-lone-peak-5-3062.html)
-- **Cap**: [GOCap – Century – Majestic](https://cieleathletics.com/eu/product/gocap-century-majestic/)
+- **Trail shoes**: Altra Lone Peak 5
+- **Cap**: GOCap – Century – Majestic
 - **Retired**:
   - [On Run Cloudflow](https://www.on-running.com/en-us/products/cloudflow)
 
@@ -78,6 +78,6 @@ Some ideas for meals closer to the race:
 
 ### Resource
 
-- [Inside the nutrition strategy of pro ultra-runners during the UTMB](https://www.naak.com/blogs/articles/nutrition-tips-from-pro-ultra-runners-and-naak-lab-for-utmb)
+- [Inside the nutrition strategy of pro ultra-runners during the UTMB](https://ch.naak.com/blogs/articles/nutrition-tips-from-pro-ultra-runners-and-naak-lab-for-utmb)
 - [Luchos](https://luchos.com/) - Guava energy blocks
 - [Fueling for Success at the UTMB Finals](https://uphillathlete.com/trail-running/fueling-for-utmb/)

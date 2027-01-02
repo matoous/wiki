@@ -84,5 +84,4 @@
 
 ### Templates
 
-- [Figma PRD](https://coda.io/@yuhki/figmas-approach-to-product-requirement-docs/prd-name-of-project-1)
 - [PRD Template](https://docs.google.com/document/d/1mEMDcHmtQ6twzNlpvF-9maNlAcezpWDtCnyIqWkODZs/edit#heading=h.7ueoyja6ijay) by Kevin Yien (Square)

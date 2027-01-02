@@ -22,7 +22,7 @@
 
 ### Nomad
 
-1. Deploy - [https://www.nomadproject.io/docs/install/production/](https://www.nomadproject.io/docs/install/production/)
+1. [Deploy Nomad in production](https://developer.hashicorp.com/nomad/docs/deploy/production)
 2. ACL
 3. Gossip Encryption
 4. TLS Encryption

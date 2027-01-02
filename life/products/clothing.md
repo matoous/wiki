@@ -4,7 +4,7 @@
 
 ## Casual
 
-- [Asket](https://www.asket.com/de/mens/) - minimalistic wardrobe essentials, expensive-ish, but I buy must of my casual wear there
+- [Asket](https://www.asket.com/en-de/mens) - minimalistic wardrobe essentials, expensive-ish, but I buy must of my casual wear there
 - [I Love Ugly](https://www.iloveugly.com/)
 - [Faherty](https://fahertybrand.com/collections/mens-bestsellers)
 - [Uniqlo](https://www.uniqlo.com/) - cheap casual wear

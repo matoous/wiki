@@ -18,4 +18,4 @@
 
 ## Short stories
 
-- [They're Made out of Meat](https://www.mit.edu/people/dpolicar/writing/prose/text/thinkingMeat.html)
+- [They're Made out of Meat](https://web.mit.edu/dpolicar/www/writing/prose/text/thinkingMeat.html)

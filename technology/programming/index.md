@@ -21,13 +21,12 @@
   2. [Pulling a New Proof from Knuth’s Fixed-Point Printer](https://research.swtch.com/fp-knuth)
   3. [Floating-Point Printing and Parsing Can Be Simple And Fast](https://research.swtch.com/fp)
   4. [Fast Unrounded Scaling: Proof by Ivy](https://research.swtch.com/fp-proof)
-- [More challenging projects every programmer should try](https://web.eecs.utk.edu/~azh/blog/morechallengingprojects.html)
+- [More challenging projects every programmer should try](https://austinhenley.com/blog/morechallengingprojects.html)
   - Ray tracing, Key-Value store, Web browser, Stock trading bot
 - [What I learned from Software Engineering at Google](https://swizec.com/blog/what-i-learned-from-software-engineering-at-google/)
 - [Awesome Functional Programming](https://github.com/xgrommx/awesome-functional-programming)
 - [Every Programmer Should Know](https://github.com/mtdvio/every-programmer-should-know)
 - [A debugging manifesto](https://jvns.ca/blog/2022/12/08/a-debugging-manifesto/)
-- [Logging practices I follow](https://www.16elt.com/2023/01/06/logging-practices-I-follow/)
 - [When life gives you lemons, write better error messages](https://wix-ux.com/when-life-gives-you-lemons-write-better-error-messages-46c5223e1a2f)
 - [Hedy](https://www.hedy.org) - Textual programming for the classroom
 

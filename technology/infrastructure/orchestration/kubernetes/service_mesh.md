@@ -4,7 +4,7 @@
 
 - [Service Mesh For Dummies](https://www.vmware.com/content/dam/learn/en/amer/fy21/pdf/498818_Service_Mesh_for_Dummies.pdf)
 - [Service mesh use cases](https://lucperkins.dev/blog/service-mesh-use-cases/)
-- [Kuma](https://github.com/Kong/kuma) - Universal Control Plane for your Service Mesh. ([Web](https://kuma.io/))
+- [Kuma](https://github.com/kumahq/kuma) - Universal Control Plane for your Service Mesh. ([Web](https://kuma.io/))
 - [Chaos Mesh](https://github.com/pingcap/chaos-mesh) - Cloud-native Chaos Engineering platform that orchestrates chaos on Kubernetes environments.
 - [Linkerd](https://github.com/linkerd/linkerd2) - Service mesh for Kubernetes and beyond. ([Web](https://linkerd.io/))
 - [linkerd2-proxy](https://github.com/linkerd/linkerd2-proxy) - World's best service mesh proxy.

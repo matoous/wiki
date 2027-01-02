@@ -53,7 +53,7 @@
 - [Embassy](https://embassy.dev) - The next-generation framework for embedded applications #embed #rust #hardware
 - [Diesel](https://docs.diesel.rs/master/diesel/index.html)
 - [Bevy Game Engine](https://bevyengine.org/)
-- [Amethyst Game Engine](https://amethyst.rs)
+- [Amethyst Game Engine](https://github.com/amethyst/amethyst)
 - [Rocket](https://rocket.rs/) - web framework
 - [Actix](https://actix.rs/) - web framework
 - [serde-encrypt](https://github.com/laysakura/serde-encrypt) - encryption & decryption for serde
@@ -80,5 +80,5 @@
 
 - [Extreme Bevy: Making a p2p web game with rust and rollback netcode](https://johanhelsing.studio/posts/extreme-bevy)
 - [Chess game in Rust using Bevy](https://caballerocoll.com/blog/bevy-chess-tutorial/)
-- [Write a First Person Game in 2KB With Rust](https://grantshandy.github.io/posts/raycasting/)
+- [Write a First Person Game in 2KB With Rust](https://grantshandy.github.io/raycasting/)
 - [Rapier](https://rapier.rs) - 2D and 3D physics engine

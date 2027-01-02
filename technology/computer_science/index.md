@@ -60,17 +60,15 @@
 - [Search for RFCs](https://rfc.fyi)
 - [Foundations of Computer Science](http://infolab.stanford.edu/~ullman/focs.html)
 - [A Self-Learning, Modern Computer Science Curriculum](https://functionalcs.github.io/curriculum/#org71f231a)
-- [cs-books/influential-cs-books](https://github.com/cs-books/influential-cs-books#readme)
 - [ossu/computer-science](https://github.com/ossu/computer-science#readme)
 - [Teach Yourself Computer Science](https://teachyourselfcs.com/)
-- [yngz/cs-roadmap](https://github.com/yngz/cs-roadmap#readme)
-- [Curated Self Study Guide for Computer Science and DevOps/SRE/SysAdmin](https://sharjeelsayed.github.io/selfupgradeitprof.txt)
+- [Curated Self Study Guide for Computer Science and DevOps/SRE/SysAdmin](https://learn.sharjeelsayed.com/)
 - [Computer Science from the Bottom Up](https://www.bottomupcs.com/)
 - [Foundational knowledge for programmers](https://github.com/err0r500/foundational-knowledge-for-programmers)
 - [Mathematics and computer science](notion://www.notion.so/matousdz/cr.yp.to/djb.html) _by D. J. Bernstein_
 - [Computer Sciencewithout a computer](https://csunplugged.org/en/)
 - [Best Paper Awards in Computer Science](https://jeffhuang.com/best_paper_awards/)
-- [More challenging projects every programmer should try](https://web.eecs.utk.edu/~azh/blog/morechallengingprojects.html)
+- [More challenging projects every programmer should try](https://austinhenley.com/blog/morechallengingprojects.html)
 - [base cs](https://medium.com/basecs) - *Exploring the basics of computer science, every Monday, for a year.*
 - [Falsehoods CS Students (Still) Believe Upon Graduating](https://www.netmeister.org/blog/cs-falsehoods.html)
 - [The Missing Semester of Your CS Education](https://missing.csail.mit.edu/)
@@ -98,7 +96,7 @@
 - [GDPR For Developers By Example](https://getparthenon.com/blog/gdpr-for-developers-by-example/)
 - [The Cursed Computer Iceberg Meme](https://suricrasia.online/iceberg/)
 - [Advanced Data Structures](https://courses.csail.mit.edu/6.851/spring21/lectures/)
-- [A Gentle Introduction to CRDTs (Conflict Free Replicated Data types (CRDTs))](https://vlcn.io/blog/gentle-intro-to-crdts.html)
+- [A Gentle Introduction to CRDTs (Conflict Free Replicated Data types (CRDTs))](https://vlcn.io/blog/intro-to-crdts)
 - [Bootcamp](https://github.com/Lesabotsy/bootcamp) - guide for people who want to self-study the basics of Computer Science #study #computer-science #guide
 - [What I Learned From Two Years of Teaching High School CS](https://blog.charliemeyer.co/what-i-learned-from-two-years-of-teaching-high-school-cs/) #computer-science #teaching
 - [CS109A Introduction to Data Science - Decision Trees (presentation)](https://harvard-iacs.github.io/2019-CS109A/lectures/lecture15/presentation/Lecture15_Decision_Trees.pdf)

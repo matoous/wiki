@@ -8,7 +8,7 @@
 
 ## Resources
 
-- [**The Book of Shaders**](https://www.thebookofshaders.com/) #shaders
+- [**The Book of Shaders**](https://thebookofshaders.com/) #shaders
 - [openframe](https://openframe.io/) - a platform for displaying digital art
 - [Shader Art using WebGPU](https://github.com/pythops/shader-art-rs) #shaders #art #rust
 - [SwissGL](https://github.com/google/swissgl) - SwissGL is a minimalistic wrapper on top of WebGL2 JS API. It's designed to reduce the amount of boilerplate code required to manage GLSL shaders, textures and framebuffers when making procedural visualizations or simulations. 

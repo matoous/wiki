@@ -31,7 +31,7 @@ In general, I try to follow these rules:
 - [Ask HN: What did you do when you suddenly got rich? | Hacker News](https://news.ycombinator.com/item?id=20521902)
 - [Emsu/prophet](https://github.com/Emsu/prophet)
 - [Financial Markets | Coursera](https://www.coursera.org/learn/financial-markets-global)
-- [Quadratic Payments: A Primer](https://vitalik.ca/general/2019/12/07/quadratic.html)
+- [Quadratic Payments: A Primer](https://vitalik.eth.limo/general/2019/12/07/quadratic.html)
 - [Reddit has become a guide to personal finance | Hacker News](https://news.ycombinator.com/item?id=22478854)
 - [Ask HN: Book recommendations for understanding financial systems? | Hacker News](https://news.ycombinator.com/item?id=22573204)
 - [Dow Falls 2997 points worst drop since 1987 crash | Hacker News](https://news.ycombinator.com/item?id=22597192)

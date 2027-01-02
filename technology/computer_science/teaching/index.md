@@ -8,7 +8,7 @@
 
 ## Language-Specific Guides
 
-- [Teaching C](https://blog.regehr.org/archives/1393A)
+- [Teaching C](https://blog.regehr.org/archives/1393)
 
 ## Resources
 

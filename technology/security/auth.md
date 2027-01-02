@@ -45,7 +45,6 @@
 
 - [Basic HTTP Auth via Cloudflare Workers](https://github.com/dommmel/cloudflare-workers-basic-auth) - Can be used to protect static HTML pages.
 - [Single Sign-On Solutions (2021)](https://www.reddit.com/r/selfhosted/comments/mu9gsm/single_signon_solutions/)
-- [AuthCompanion](https://github.com/pmprosociety/authcompanion) - Effortless, open source, token-based user management server - well suited for microservices and static website projects.
 - [Behind GitHub’s new authentication token formats](https://github.blog/2021-04-05-behind-githubs-new-authentication-token-formats/)
   - contrary to currently popular JWT they use custom tokens
   - tokens are prefixed to make them easily distinguishable
@@ -69,7 +68,6 @@
 - [Simple Auth Setup for Your React App (2020)](https://arunoda.me/blog/simple-auth-setup-for-your-react-app)
 - [Magic Link](https://magic.link/) - Drop passwords. Use magic links.
 - [User authentication with passwords, What’s SRP? (2020)](https://www.cryptologie.net/article/503/user-authentication-with-passwords-whats-srp/)
-- [JustAuthenticateMe](https://www.justauthenticate.me/) - Passwordless email-based authentication for your web app.
 - [loginsrv](https://github.com/tarent/loginsrv) - Standalone minimalistic login server providing a JWT login for multiple login backends.
 - [Designing an Authentication System: a Dialogue in Four Scenes (1988)](https://web.mit.edu/kerberos/dialogue.html) ([HN](https://news.ycombinator.com/item?id=23352856))
 - [Okta Identity Cloud](https://www.okta.com/) - Gives you one trusted platform to secure every identity in your organization, including your workforce and customers. ([Okta Developer Platform](https://developer.okta.com/))
@@ -144,7 +142,7 @@
 - [The Developer’s Guide to SSO](https://workos.com/blog/the-developers-guide-to-sso) - on SSO, SAML, and more
 - [Catch twenty two-factor](https://oversharing.substack.com/p/catch-twenty-two-factor) - some tips on managing MFA
 - [Passwords are dead, long live PassKeys? How to log in, in 2023 ](https://www.ory.sh/overview-login-password-passkey-webauthn-totp-sso-faceid/)
-- [Identity-Native Infrastructure Access Management](https://goteleport.com/static/resources/books/identity-native-infrastructure-access-management-oreilly.pdf)
+- [Identity-Native Infrastructure Access Management](https://goteleport.com/identity-native-infrastructure-access-management/)
   - How to authorize users using certificates.
 - [Towards a test-suite for TOTP codes](https://shkspr.mobi/blog/2025/03/towards-a-test-suite-for-totp-codes/)
 
@@ -156,7 +154,7 @@
 
 ### Resources
 
-- [Why Google Zanzibar Shines at Building Authorization](https://blog.warrant.dev/why-zanzibar-shines-at-building-authorization/)
+- [Why Google Zanzibar Shines at Building Authorization](https://workos.com/blog/google-zanzibar-authorization)
 - [Ory Keto](https://github.com/ory/keto) - Open source implementation of "Zanzibar: Google's Consistent, Global Authorization System".
 - [Zanzibar: Google’s Consistent, Global Authorization System (2019)](https://www.youtube.com/watch?v=mstZT431AeQ) ([Web](https://research.google/pubs/pub48190/))
 - [Google Zanzibar for the rest of us](https://www.osohq.com/post/google-zanzibar-for-the-rest-of-us)

@@ -77,7 +77,7 @@
 
 ### Resources
 
-- [The Product-Minded Software Engineer](https://blog.pragmaticengineer.com/the-product-minded-engineer/amp/)
+- [The Product-Minded Software Engineer](https://blog.pragmaticengineer.com/the-product-minded-engineer/)
   - Proactive with product ideas/opinions
   - Interest in the business, user behavior and data on this
   - Curiosity and a keen interest in "why?"
@@ -187,7 +187,6 @@ specific area, e.g. API design.
   - Read (at least partially) the (available) documentation for the hardware, platform, and tools that you use most commonly.
 - [Being a glue](https://noidea.dog/glue)
 - [What does sponsorship look like?](https://larahogan.me/blog/what-sponsorship-looks-like/)
-- [The Product-Minded Software Engineer](https://blog.pragmaticengineer.com/the-product-minded-engineer/)
 
 ## Engineering Manager
 
@@ -204,7 +203,7 @@ specific area, e.g. API design.
 - [11 Principles of Engineering Management](https://acjay.com/2022/03/11/11-principles-of-engineering-management/)
 - [Stop Overcomplicating It: The Simple Guidebook to Upping Your Management Game](https://review.firstround.com/stop-overcomplicating-it-the-simple-guidebook-to-upping-your-management-game)
 - [What To Do When Your Feedback Doesn't Land](https://larahogan.me/blog/feedback-doesnt-land/)
-- [Flo Health’s path to the hiring strategy in engineering](https://vickiboykis.com/2022/07/25/looking-back-at-two-years-at-automattic-and-tumblr/)
+- [Looking back at two years at Automattic and Tumblr](https://vickiboykis.com/2022/07/25/looking-back-at-two-years-at-automattic-and-tumblr/)
 - [Get Straight to the Point](https://www.theengineeringmanager.com/growth/get-straight-to-the-point/)
 - [Moving From IC to Engineering Manager](https://staysaasy.com/management/2023/08/13/ic-to-em.html)
 - [Moving From Blame to Accountability](https://thesystemsthinker.com/moving-from-blame-to-accountability/)

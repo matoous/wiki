@@ -2,7 +2,7 @@
 
 ## Resources
 
-- [📡 WiFi Login Card](https://wifi.dev.bdw.to/)
+- [📡 WiFi Login Card](https://wificard.io/)
 
 ## Devices
 

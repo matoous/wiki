@@ -10,7 +10,6 @@
 
 ## Books
 
-- [Best Economics Books: 49 Books To Really Understand Economics * Filmmaking Lifestyle](https://filmlifestyle.com/best-economics-books/) #book
 - [Five Economics Books Expert Recommendations](https://fivebooks.com/category/economics/), updated yearly, also has top 5 in various categories such as introduction to economics, macroeconomics, etc.
 - [Against Economics (2019)](https://www.nybooks.com/articles/2019/12/05/against-economics/) #book
 - [core-econ](https://www.core-econ.org/); free online textbooks and resources for teaching and learning economics #book
@@ -34,12 +33,11 @@
 - [Economic principles](https://economicprinciples.org/) - How the economic machine works.
 - [Some guidelines (not rules) for surviving a recession](https://www.reddit.com/r/smallbusiness/comments/crpqli/any_other_recently_started_businesses_worried/)
 - [The Economics of Kenneth J. Arrow: A Selective Review (2019)](https://www.annualreviews.org/doi/full/10.1146/annurev-economics-080218-030323) ([HN](https://news.ycombinator.com/item?id=20817362))
-- [Lectures in Quantitative Economics with Python (2019)](https://python.quantecon.org/_downloads/pdf/quantitative_economics_with_python.pdf)
+- [QuantEcon lectures on quantitative economics with Python](https://quantecon.org/lectures/)
 - [QuantEcon](https://quantecon.org/) - Open source code for economic modeling.
-- [Money creation in the modern economy (2014)](https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-creation-in-the-modern-economy.pdf?la=en)
 - [Negative Interest Rates Are Going to Ruin Everything (2020)](https://prestonbyrne.com/2020/01/10/nirp-is-going-to-ruin-everything/) ([Tweet](https://twitter.com/paulg/status/1216031124327141378)) ([HN](https://news.ycombinator.com/item?id=22024200))
 - [CORE](https://www.core-econ.org/) - Economics for a changing world.
-- [Economic Research at the St. Louis Fed](https://research.stlouisfed.org/about.html) - Expand the frontier of economic knowledge by producing high-quality original research in the areas of macroeconomics, money and banking, and applied microeconomics.
+- [Economic Research at the St. Louis Fed](https://www.stlouisfed.org/research) - Expand the frontier of economic knowledge by producing high-quality original research in the areas of macroeconomics, money and banking, and applied microeconomics.
 - [Ask HN: What are you reading to make sense of the economy? (2020)](https://news.ycombinator.com/item?id=22861452)
 - [Explained | The Stock Market (2020)](https://www.youtube.com/watch?v=ZCFkWDdmXG8)
 - [The Stock Market vs. The Economy (2020)](https://www.youtube.com/watch?v=0ECqDaPjjV0)
@@ -74,10 +72,9 @@
 - [EconML](https://github.com/microsoft/EconML) - Python Package for ML-Based Heterogeneous Treatment Effects Estimation. ([Web](https://www.microsoft.com/en-us/research/group/alice/))
 - [The Great Reset | World Economic Forum](https://www.weforum.org/great-reset/)
 - [The Fraying of the US Global Currency Reserve System (2020)](https://www.lynalden.com/fraying-petrodollar-system/) ([HN](https://news.ycombinator.com/item?id=25407583)) ([HN 2](https://news.ycombinator.com/item?id=25558573))
-- [Why Do People Stay Poor? (2020)](https://www.lse.ac.uk/economics/Assets/Documents/personal-pages/robin-burgess/why-do-people-stay-poor-evidence-on-poverty-traps-from-rural-bangladesh-revision-V4-32.pdf) ([HN](https://news.ycombinator.com/item?id=25568800))
+- [Why Do People Stay Poor? (2020)](https://sticerd.lse.ac.uk/_new/publications/abstract/?index=6937) ([HN](https://news.ycombinator.com/item?id=25568800))
 - [What recent economics book did you really like? (2021)](https://www.reddit.com/r/AskEconomics/comments/konc5w/what_recent_economics_book_did_you_really_like/)
 - [How Money Works (2021)](https://twitter.com/paraschopra/status/1346688696599252993)
-- [Economic Research - St. Louis Fed](https://research.stlouisfed.org/)
 - [How religion shaped modern economics (2021)](https://www.wsj.com/articles/how-religion-shaped-modern-economics-11610643698) ([HN](https://news.ycombinator.com/item?id=25836454))
 - [Narrative Economics](https://www.nber.org/system/files/working_papers/w23075/w23075.pdf)
 - [HN: How this Ends (2021)](https://news.ycombinator.com/item?id=26171022)
@@ -98,7 +95,7 @@
 - [Making Money isn't Magic](https://www.reddit.com/r/slatestarcodex/comments/duv1x8/making_money_isnt_magic/)
 - [Fun Economic Facts](https://guzey.com/economics/fun-economic-facts/)
 - [How The Economic Machine Works by Ray Dalio (video)](https://www.youtube.com/watch?v=PHe0bXAIuk0); summarizes all the basics in 30 min long video. Productivity growth, short term dept cycle, and long term depth cycle.
-- [Money creation in the modern economy](https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-creation-in-the-modern-economy.pdf)
+- [Money creation in the modern economy (2014)](https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-creation-in-the-modern-economy.pdf)
   - Majority of money in the modern economy is created by commercial banks making loans
 - [Evidence from leaked account data on how elites use offshore banking (pdf)](https://www.brookings.edu/wp-content/uploads/2021/05/What-lies-beneath_Collin.pdf)
 - [A Nobel Prize for the Credibility Revolution](https://marginalrevolution.com/marginalrevolution/2021/10/the-credibility-revolution-1.html)
